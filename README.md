@@ -31,16 +31,6 @@ interests   : [AI Tooling, MCP, Open Source, Games]
 
 ---
 
-## GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=jagadeeshgajula&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7)
-
-</div>
-
----
-
 ## Tech Stack
 
 ### Languages
