@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagadeesh-g-0ba5b3121/)
 [![JPJ Labs](https://img.shields.io/badge/JPJ%20Labs-151617?style=for-the-badge&logo=googlechrome&logoColor=FF6840)](https://jpjlabs.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Jagadeesh_gajul)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagadeesh@jpjlabs.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamjagadeeshgajula@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=jagadeeshgajula&style=for-the-badge&color=FF6840&label=PROFILE+VIEWS)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF6840&center=true&vCenter=true&width=700&lines=Building+AI+agents+that+do+real+work;Open+source+tools+over+MCP;RAG+%C2%B7+Fine-tuning+%C2%B7+Evals;Founder%2C+JPJ+Labs" />
@@ -120,7 +120,11 @@ Open to:
 
 <div align="center">
 
-![Snake](https://raw.githubusercontent.com/jagadeeshgajula/jagadeeshgajula/output/github-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jagadeeshgajula/jagadeeshgajula/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jagadeeshgajula/jagadeeshgajula/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jagadeeshgajula/jagadeeshgajula/output/github-snake.svg" />
+</picture>
 
 </div>
 
@@ -133,7 +137,7 @@ Open to:
 | LinkedIn | [linkedin.com/in/jagadeesh-g-0ba5b3121](https://www.linkedin.com/in/jagadeesh-g-0ba5b3121/) |
 | JPJ Labs | [jpjlabs.com](https://jpjlabs.com) |
 | X | [@Jagadeesh_gajul](https://x.com/Jagadeesh_gajul) |
-| Email | jagadeesh@jpjlabs.com |
+| Email | iamjagadeeshgajula@gmail.com |
 
 <div align="center">
 
